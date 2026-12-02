@@ -5,7 +5,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=mohitsaxenaa&label=Profile%20views&color=0e75b6&style=flat" alt="mohitsaxenaa" /> </p>
 
-- 👨‍💻 All of my projects are available at [https://mohitsaxenaa.github.io/portfo/](https://mohitsaxenaa.github.io/portfo/)
+- 👨‍💻 All of my projects are available at [Portfolio Website](https://mohitsaxenaa.github.io/portfolio/)
 - B.Tech CSE final year student
 - WORKING ON DSA IN JAVA
 - Frontend developer learning in React & Tailwind
